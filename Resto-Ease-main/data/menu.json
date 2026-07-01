@@ -1,0 +1,10 @@
+[
+  {
+    "id_menu": "MNU-AYAM",
+    "nama_menu": "Ayam ",
+    "harga": 34500.0,
+    "kategori": "Makanan",
+    "is_tersedia": true,
+    "tipe": "Menu"
+  }
+]

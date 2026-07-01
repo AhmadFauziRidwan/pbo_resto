@@ -1,0 +1,31 @@
+[
+  {
+    "id_transaksi": "TRX-20260701182859551-322",
+    "pesanan_terkait": {
+      "id_pesanan": "PSN-20260701182812546-701",
+      "meja_aktif": {
+        "nomor_meja": 1,
+        "is_tersedia": true
+      },
+      "status_pesanan": "selesai",
+      "list_detail": [
+        {
+          "item_menu": {
+            "id_menu": "MNU-AYAM",
+            "nama_menu": "Ayam ",
+            "harga": 34500.0,
+            "kategori": "Makanan",
+            "is_tersedia": true,
+            "tipe": "Menu"
+          },
+          "kuantitas": 2,
+          "sub_total": 69000.0
+        }
+      ]
+    },
+    "total_akhir": 75900.0,
+    "pajak": 6900.0,
+    "uang_diterima": 75900.0,
+    "kembalian": 0.0
+  }
+]

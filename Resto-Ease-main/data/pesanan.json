@@ -1,0 +1,24 @@
+[
+  {
+    "id_pesanan": "PSN-20260701182908934-201",
+    "meja_aktif": {
+      "nomor_meja": 1,
+      "is_tersedia": false
+    },
+    "status_pesanan": "aktif",
+    "list_detail": [
+      {
+        "item_menu": {
+          "id_menu": "MNU-AYAM",
+          "nama_menu": "Ayam ",
+          "harga": 34500.0,
+          "kategori": "Makanan",
+          "is_tersedia": true,
+          "tipe": "Menu"
+        },
+        "kuantitas": 1,
+        "sub_total": 34500.0
+      }
+    ]
+  }
+]
